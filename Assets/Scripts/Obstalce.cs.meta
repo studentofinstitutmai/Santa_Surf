@@ -1,0 +1,14 @@
+fileFormatVersion: 2
+guid: 69441358675928e4c8714476a1d7ed6a
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - lbSprite: {fileID: 21300000, guid: bf92116580cd27a4492deacf595dce84, type: 3}
+  - mbSprite: {fileID: 21300000, guid: 35a74117414a9de4391db56f2c54eda2, type: 3}
+  - hbSprite: {fileID: 21300000, guid: 7ea3fb2c2b515b84897133fdc5fa19bf, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
